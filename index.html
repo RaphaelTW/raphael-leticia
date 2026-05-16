@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>| Raphael & Letícia |</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,600&family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <div class="fog fog-one"></div>
+  <div class="fog fog-two"></div>
+  <div class="rose-rain" id="roseRain"></div>
+
+  <header class="header" id="topo">
+    <a href="#topo" class="brand">R <span>&</span> L</a>
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#historia">História</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#juramento">Juramento</a>
+      <a href="#carta">Carta</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="moon"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Um romance, intenso e eterno</p>
+        <h1>Raphael <span>e</span> Letícia</h1>
+        <p class="hero-text">
+          Entre sombras, risadas, olhares e caos bonito, nós viramos aquele tipo de casal que parece ter saído de um filme sombrio: elegante, estranho, apaixonado e impossível de ignorar.
+        </p>
+        <div class="hero-actions">
+          <a href="#galeria" class="btn primary">Ver nossas memórias</a>
+          <button class="btn secondary" id="spellButton">Invocar declaração</button>
+        </div>
+      </div>
+
+      <div class="hero-frame reveal">
+        <div class="ornament top-left"></div>
+        <div class="ornament bottom-right"></div>
+        <img src="assets/foto-09.png" alt="Raphael e Letícia amor eterno" />
+        <div class="frame-caption">meu par favorito</div>
+      </div>
+    </section>
+
+    <section class="section quote-section">
+      <div class="quote-card reveal">
+        <span class="quote-mark">“</span>
+        <p id="romanticQuote">
+          Momo, no meio de qualquer noite escura, você é a parte que faz tudo parecer poesia.
+        </p>
+        <button class="small-btn" id="quoteButton">Trocar frase</button>
+      </div>
+    </section>
+
+    <section class="section story" id="historia">
+      <div class="section-title reveal">
+        <p class="eyebrow">Nossa história</p>
+        <h2>Do caos ao encanto</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-icon">🦇</span>
+          <h3>Quando tudo ficou diferente</h3>
+          <p>
+            Existem pessoas que chegam como coincidência. Você chegou como destino vestido de preto, com olhar forte e presença impossível de esquecer.
+          </p>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-icon">🖤</span>
+          <h3>Nosso jeito único</h3>
+          <p>
+            A gente tem brincadeira, intensidade, carinho, pose de vilão romântico e aquela energia de casal que combina até no silêncio.
+          </p>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-icon">🥀</span>
+          <h3>Um amor que não pede permissão</h3>
+          <p>
+            Nosso amor não precisa ser comum. Ele é nosso: dramático, bonito, leal, cheio de detalhes e com cara de eternidade.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="section-title reveal">
+        <p class="eyebrow">Galeria proibida</p>
+        <h2>Retratos do nosso universo</h2>
+      </div>
+
+      <div class="gallery-controls reveal">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="dark">Gótico</button>
+        <button class="filter-btn" data-filter="love">Romântico</button>
+        <button class="filter-btn" data-filter="fun">Caos bonito</button>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="photo-card reveal" data-category="fun" data-src="assets/foto-01.jpg"><img src="assets/foto-01.jpg" alt="Raphael e Letícia se divertindo"><span>Caos, riso e nós</span></button>
+        <button class="photo-card reveal" data-category="dark" data-src="assets/foto-02.jpg"><img src="assets/foto-02.jpg" alt="Raphael e Letícia em ambiente escuro"><span>Vibe sombria perfeita</span></button>
+        <button class="photo-card reveal" data-category="dark" data-src="assets/foto-03.jpg"><img src="assets/foto-03.jpg" alt="Raphael e Letícia no rolê"><span>Olhares de filme</span></button>
+        <button class="photo-card reveal" data-category="love" data-src="assets/foto-04.jpg"><img src="assets/foto-04.jpg" alt="Raphael e Letícia juntos"><span>Perto é meu lugar</span></button>
+        <button class="photo-card reveal" data-category="love" data-src="assets/foto-05.jpg"><img src="assets/foto-05.jpg" alt="Raphael e Letícia se beijando"><span>Nosso ritual favorito</span></button>
+        <button class="photo-card reveal" data-category="fun" data-src="assets/foto-06.jpg"><img src="assets/foto-06.jpg" alt="Raphael e Letícia posando"><span>Estranhos e lindos</span></button>
+        <button class="photo-card reveal" data-category="dark" data-src="assets/foto-07.jpg"><img src="assets/foto-07.jpg" alt="Retrato de Raphael e Letícia"><span>Realeza das sombras</span></button>
+        <button class="photo-card reveal" data-category="dark" data-src="assets/foto-08.jpg"><img src="assets/foto-08.jpg" alt="Raphael e Letícia em pose intensa"><span>Nosso trono invisível</span></button>
+        <button class="photo-card reveal" data-category="love" data-src="assets/foto-09.png"><img src="assets/foto-09.png" alt="Raphael e Letícia em foto com fumaça"><span>Mãos dadas no escuro</span></button>
+        <button class="photo-card reveal" data-category="dark" data-src="assets/foto-10.jpg"><img src="assets/foto-10.jpg" alt="Raphael e Letícia em estilo gótico"><span>Elegância sombria</span></button>
+      </div>
+    </section>
+
+    <section class="section ritual" id="juramento">
+      <div class="ritual-card reveal">
+        <p class="eyebrow">Juramento eterno</p>
+        <h2>Amorzinho, minha musa das trevas</h2>
+        <p>
+          Eu não prometo um amor comum. Prometo um amor com presença, com cuidado, com desejo de ficar, com lealdade de alma antiga e com aquele drama bonito que só nós entendemos.
+        </p>
+        <p>
+          Que eu seja o teu Gomez, encantado por cada detalhe seu, e que você continue sendo minha Amorzinho: intensa, linda, dona do meu olhar e do meu coração.
+        </p>
+        <div class="heart-lock">
+          <span>Raphael</span>
+          <button id="heartButton" aria-label="Acender coração">♥</button>
+          <span>Amorzinho</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter" id="carta">
+      <div class="letter-wrap reveal">
+        <div class="wax-seal">R&L</div>
+        <p class="eyebrow">Carta para abrir no escuro</p>
+        <h2>Para Letícia</h2>
+        <div class="typewriter" id="typewriter"></div>
+        <button class="btn primary" id="restartLetter">Ler de novo</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="photoModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Fechar imagem">×</button>
+    <img id="modalImage" src="" alt="Foto ampliada" />
+  </div>
+
+  <div class="spell-modal" id="spellModal" aria-hidden="true">
+    <div class="spell-box">
+      <button class="modal-close spell-close" id="spellClose" aria-label="Fechar declaração">×</button>
+      <h2>Declaração invocada</h2>
+      <p>
+        Amorzinho, você é meu feitiço favorito: o tipo de amor que arrepia, acalma e faz o mundo inteiro parecer pequeno quando eu estou do seu lado.
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Feito por Raphael para Letícia — um amor tão escuro quanto elegante, tão forte quanto eterno.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
